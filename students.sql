@@ -11,3 +11,6 @@ INSERT INTO students VALUES(3, 'Tannu', 91, 'Saharanpur);
 INSERT INTO students VALUES(4, 'Srishti', 95, 'Saharanpur);
 
 SELECT * FROM students;
+SELECT * FROM students WHERE name = 'Unnati';
+SELECT * FROM students ORDER BY name;
+SELECT COUNT(*) FROM students;
